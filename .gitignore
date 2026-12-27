@@ -1,0 +1,19 @@
+# C++ build products
+*.exe
+*.out
+*.o
+*.obj
+*.pdb
+
+# Debug and build directories
+build/
+dist/
+Debug/
+Release/
+
+# Editor and IDE files
+.vscode/
+.idea/
+*.sln
+*.suo
+*.user
